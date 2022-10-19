@@ -49,5 +49,6 @@ Compatível com `Windows` e `Linux`
 - Abra o “Prompt de Comando do Desenvolvedor para VS 2022”. Fica no meu iniciar na pasta do Visual Studio 2022.
   - Digite: `cmake --version`
 
+![image](https://user-images.githubusercontent.com/84406892/196698215-544823b9-e7aa-4a7b-bf23-b94acc29984f.png)
 
 </p>
