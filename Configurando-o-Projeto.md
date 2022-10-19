@@ -62,6 +62,8 @@ Compatível com `Windows` e `Linux`
 
 ### Conteúdo do `main.cpp`
 
+<p>
+
 ```
 #include <iostream>
 
@@ -75,3 +77,13 @@ O Visual Studio não reconhece isso como um projeto C++, ou uma solution de dese
 
 É necessário configurar o CMAKE para construir o projeto e permitir a execução do mesmo.
 
+</p>
+
+### Dentro da pasta criada
+
+<p>
+
+- Criar um arquivo com nome `CMakeList.txt`
+  - Só de criar o arquivo o Visual Studio vai identificar que é uma configuração do CMake
+
+</p>
