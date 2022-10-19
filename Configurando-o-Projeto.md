@@ -29,4 +29,9 @@ Compatível com `Windows` e `Linux`
   - Desenvolvimento de Jogos com a Unity
   - Desenvolvimento de jogos com C++
 
+- Extensões
+  - [Output enhancer](https://marketplace.visualstudio.com/items?itemName=NikolayBalakin.Outputenhancer)
+    - Colore as informações do consol
+
+
 </p>
