@@ -59,35 +59,3 @@ Compatível com `Windows` e `Linux`
 1. Crie uma pasta (exemplo: compgrafica) no diretório que preferir.
 2. Abra a pasta e clique com o botão direito e escolha abrir com o Visual Studio.
 3. Criar um arquivo com o nome `main.cpp`
-
-### Conteúdo do `main.cpp`
-
-<p>
-
-```
-#include <iostream>
-
-int main(){
-	std::cout << "Computação Gráfica com OpenGL" << std::endl;
-	return 0;
-}
-```
-
-O Visual Studio não reconhece isso como um projeto C++, ou uma solution de desenvolvimento, portanto não será possível executar da forma que está.
-
-É necessário configurar o CMAKE para construir o projeto e permitir a execução do mesmo.
-
-</p>
-
-### Dentro da pasta criada
-
-<p>
-
-- Criar um arquivo com nome `CMakeList.txt`
-  - Só de criar o arquivo o Visual Studio vai identificar que é uma configuração do CMake
-
-![image](https://user-images.githubusercontent.com/84406892/196702260-788a90d5-cee9-476f-bd6c-532cc60a510d.png)
-
-
-
-</p>
