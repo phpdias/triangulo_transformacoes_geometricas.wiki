@@ -38,5 +38,16 @@ Compatível com `Windows` e `Linux`
   - [Output enhancer](https://marketplace.visualstudio.com/items?itemName=NikolayBalakin.Outputenhancer)
     - Colore as informações do consol
 
+</p>
+
+# CMake
+
+<p>
+
+- Configurando o CMake no Visual Studio Code.
+- Tentando o ambiente
+- Abra o “Prompt de Comando do Desenvolvedor para VS 2022”. Fica no meu iniciar na pasta do Visual Studio 2022.
+  - Digite: `cmake --version`
+
 
 </p>
