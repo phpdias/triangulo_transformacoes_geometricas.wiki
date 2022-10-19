@@ -70,3 +70,8 @@ int main(){
 	return 0;
 }
 ```
+
+O Visual Studio não reconhece isso como um projeto C++, ou uma solution de desenvolvimento, portanto não será possível executar da forma que está.
+
+É necessário configurar o CMAKE para construir o projeto e permitir a execução do mesmo.
+
