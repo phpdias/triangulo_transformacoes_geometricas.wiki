@@ -17,3 +17,16 @@ Compatível com `Windows` e `Linux`
 </p>
 
 # Preparando o ambiente de desenvolvimento
+
+<p>
+
+- [Visual Studio 2022](https://visualstudio.microsoft.com/pt-br/vs/community/)
+
+- Pacotes
+  - Desenvolvimento desktop com C++
+    - Neste grupo selecione também a Ferramentas de build do MSVC v143 - VS; 
+  - Desenvolvimento desktop com .NET
+  - Desenvolvimento de Jogos com a Unity
+  - Desenvolvimento de jogos com C++
+
+</p>
