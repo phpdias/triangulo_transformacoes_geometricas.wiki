@@ -58,4 +58,4 @@ Compatível com `Windows` e `Linux`
 ## Criando um projeto
 1. Crie uma pasta (exemplo: compgrafica) no diretório que preferir.
 2. Abra a pasta e clique com o botão direito e escolha abrir com o Visual Studio.
-3. Criar um arquivo com o nome `main.cpp`
+3. Insira os arquivos `main.cpp` e `CMakeList.txt` disponíveis no repositório.
