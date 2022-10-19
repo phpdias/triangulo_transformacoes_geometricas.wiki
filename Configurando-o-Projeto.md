@@ -86,4 +86,6 @@ O Visual Studio não reconhece isso como um projeto C++, ou uma solution de dese
 - Criar um arquivo com nome `CMakeList.txt`
   - Só de criar o arquivo o Visual Studio vai identificar que é uma configuração do CMake
 
+![image](https://user-images.githubusercontent.com/84406892/196701123-8ce11250-c480-4664-990a-c799f65bb443.png)
+
 </p>
