@@ -59,3 +59,14 @@ Compatível com `Windows` e `Linux`
 1. Crie uma pasta (exemplo: compgrafica) no diretório que preferir.
 2. Abra a pasta e clique com o botão direito e escolha abrir com o Visual Studio.
 3. Criar um arquivo com o nome `main.cpp`
+
+### Conteúdo do `main.cpp`
+
+```
+#include <iostream>
+
+int main(){
+	std::cout << "Computação Gráfica com OpenGL" << std::endl;
+	return 0;
+}
+```
