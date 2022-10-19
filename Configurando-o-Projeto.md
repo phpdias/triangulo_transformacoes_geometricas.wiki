@@ -44,7 +44,7 @@ Compatível com `Windows` e `Linux`
 
 <p>
 
-- Configurando o CMake no Visual Studio Code.
+## Configurando o CMake no Visual Studio Code.
 - Tentando o ambiente
 - Abra o “Prompt de Comando do Desenvolvedor para VS 2022”. Fica no meu iniciar na pasta do Visual Studio 2022.
   - Digite: `cmake --version`
@@ -52,3 +52,10 @@ Compatível com `Windows` e `Linux`
 ![image](https://user-images.githubusercontent.com/84406892/196698215-544823b9-e7aa-4a7b-bf23-b94acc29984f.png)
 
 </p>
+
+# Configuração básica de um projeto com OpenGL
+
+## Criando um projeto
+1. Crie uma pasta (exemplo: compgrafica) no diretório que preferir.
+2. Abra a pasta e clique com o botão direito e escolha abrir com o Visual Studio.
+3. Criar um arquivo com o nome `main.cpp`
