@@ -107,5 +107,10 @@ Pode renomear as pastas para facilitar identificação. Exemplo:
 
 ![image](https://user-images.githubusercontent.com/84406892/197080409-5e62d777-14ba-459f-8548-20792ded68b7.png)
 
+`Atenção`
+
+Dentro da pasta dependências/glm /glm/glm
+
+Pegue todo o **conteúdo** da `última pasta glm` e **coloque** na pasta `glm anterior`
 
 </p>
