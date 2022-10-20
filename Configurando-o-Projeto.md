@@ -51,7 +51,7 @@ Compatível com `Windows` e `Linux`
 
 ![image](https://user-images.githubusercontent.com/84406892/196698215-544823b9-e7aa-4a7b-bf23-b94acc29984f.png)
 
-</p>
+
 
 # Configuração básica de um projeto com OpenGL
 
@@ -59,3 +59,25 @@ Compatível com `Windows` e `Linux`
 1. Crie uma pasta (exemplo: compgrafica) no diretório que preferir.
 2. Abra a pasta e clique com o botão direito e escolha abrir com o Visual Studio.
 3. Insira os arquivos `main.cpp` e `CMakeList.txt` disponíveis no repositório.
+
+- Toda vez que salvar o arquivo o projeto será reconfigurado e o executável será 
+compilado.
+
+- Agora o Visual Studio consegue executar o projeto, basta selecionar ele no 
+botão de executar
+
+![image](https://user-images.githubusercontent.com/84406892/197079341-e169de15-03e0-454f-b88f-d2c84486d7e7.png)
+
+Através do atalho `CTRL + F5`, também `compila` e `executa` **o projeto**.
+
+![image](https://user-images.githubusercontent.com/84406892/197079519-46299b2e-4def-4e56-bc3f-0bbfc4e974d7.png)
+
+- Note que o diretório out/build foi criado, lá que é construído o executável.
+
+![image](https://user-images.githubusercontent.com/84406892/197079602-319b1137-f7cb-4c02-9e8d-565db2b8e2bb.png)
+
+
+## Dependências
+
+
+</p>
