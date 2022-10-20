@@ -93,4 +93,19 @@ Cada site tem sua particularidade, basta identificar a seção de download dos b
 
 ### Configurando as Dependências
 
+Crie uma pasta “dependências” e extraia as bibliotecas baixadas.
+
+Pode renomear as pastas para facilitar identificação. Exemplo:
+ 
+• glew 
+
+• glfw 
+
+• Glm
+
+• stb
+
+![image](https://user-images.githubusercontent.com/84406892/197080409-5e62d777-14ba-459f-8548-20792ded68b7.png)
+
+
 </p>
