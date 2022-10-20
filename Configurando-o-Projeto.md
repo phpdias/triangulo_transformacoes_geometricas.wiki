@@ -79,5 +79,17 @@ Através do atalho `CTRL + F5`, também `compila` e `executa` **o projeto**.
 
 ## Dependências
 
+- [GLM – OpenGL Mathematics](https://glm.g-truc.net/0.9.9/index.html)
+
+- [GLFW - OpenGL Framework](https://www.glfw.org/)
+
+- [GLEW - OpenGL Extension Wrangler](http://glew.sourceforge.net/)
+
+- [STB – Single File Libary](https://github.com/nothings/stb)
+
+- Basta realizar o download de todas as bibliotecas listadas acima.
+
+- Cada site tem sua particularidade, basta identificar a seção de download dos binários (DLL e executáveis).
+
 
 </p>
