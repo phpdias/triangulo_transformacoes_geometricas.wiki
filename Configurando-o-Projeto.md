@@ -87,9 +87,10 @@ Através do atalho `CTRL + F5`, também `compila` e `executa` **o projeto**.
 
 - [STB – Single File Libary](https://github.com/nothings/stb)
 
-- Basta realizar o download de todas as bibliotecas listadas acima.
+Basta realizar o download de todas as bibliotecas listadas acima.
 
-- Cada site tem sua particularidade, basta identificar a seção de download dos binários (DLL e executáveis).
+Cada site tem sua particularidade, basta identificar a seção de download dos binários (DLL e executáveis).
 
+### Configurando as Dependências
 
 </p>
